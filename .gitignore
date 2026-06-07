@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Data
+.pomodoro_data.json
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+*.pyc
+
+# Misc
+first cc
